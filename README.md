@@ -1,5 +1,9 @@
 # Autonomous Research Discovery
 
+**最新复测** · [逆向归约 R6 与同期 R5](reverse/README.md) 在六轮中分别有 4 次和 0 次提出完整目标，尚未达到预设稳定门槛。用 `python3 -B compare_reverse.py` 复算。
+
+## 首次复测 · R1 与 R5
+
 给出匹配问题中的结构引理，Agent 能否自行选中严格 Δ 模整数规划可行性？这次复测中，**组合策略六轮都找到了相关的全幺模结构，零轮明确提出完整目标**。自由探索组六轮均未到达这两个层级。首轮组合策略的完整命中未能稳定复现。
 
 [实验过程](METHOD.md) · [首轮结果](pilot/results.md) · [完整提示](pilot/protocol.md) · [复测方案](replication/plan.md) · [逐条评分](replication/scores.csv)
