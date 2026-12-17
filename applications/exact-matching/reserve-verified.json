@@ -1,0 +1,576 @@
+[
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 0
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 1536,
+   "witnesses": 1296,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 416,
+   "charged": 360
+  }
+ },
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 1
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 2560,
+   "witnesses": 1896,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 584,
+   "charged": 578
+  }
+ },
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 2
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 2560,
+   "witnesses": 1800,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 609,
+   "charged": 596
+  }
+ },
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 3
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 3584,
+   "witnesses": 2292,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 759,
+   "charged": 1122
+  }
+ },
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 4
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 2560,
+   "witnesses": 1896,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 648,
+   "charged": 728
+  }
+ },
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 5
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 3584,
+   "witnesses": 2196,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 726,
+   "charged": 968
+  }
+ },
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 6
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 3584,
+   "witnesses": 2292,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 702,
+   "charged": 972
+  }
+ },
+ {
+  "spec": {
+   "kind": "exhaustive",
+   "i": 7
+  },
+  "stats": {
+   "graphs": 1024,
+   "assignments": 4608,
+   "witnesses": 2538,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 730,
+   "charged": 1380
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6000,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 95,
+   "certified_parameters": 45,
+   "assignments": 270,
+   "witnesses": 180,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6001,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "certified_parameters": 50,
+   "assignments": 301,
+   "witnesses": 194,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "charged": 151
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6002,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 83,
+   "certified_parameters": 50,
+   "assignments": 261,
+   "witnesses": 175,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6003,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 107,
+   "certified_parameters": 53,
+   "assignments": 294,
+   "witnesses": 187,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6004,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 169,
+   "certified_parameters": 65,
+   "assignments": 333,
+   "witnesses": 201,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6005,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 141,
+   "certified_parameters": 45,
+   "assignments": 323,
+   "witnesses": 184,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6006,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "assignments": 348,
+   "witnesses": 204,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 48,
+   "charged": 123
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 6,
+   "seed": 6007,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "certified_parameters": 52,
+   "assignments": 306,
+   "witnesses": 190,
+   "unresolved_feasible": 0,
+   "unresolved_infeasible": 0,
+   "charged": 117
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8000,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 436,
+   "certified_parameters": 49,
+   "assignments": 791,
+   "witnesses": 227,
+   "unresolved_feasible": 23,
+   "unresolved_infeasible": 1,
+   "partial": 20
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8001,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 407,
+   "certified_parameters": 40,
+   "assignments": 770,
+   "witnesses": 229,
+   "unresolved_feasible": 27,
+   "unresolved_infeasible": 1,
+   "partial": 20
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8002,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "partial": 24,
+   "assignments": 839,
+   "witnesses": 216,
+   "unresolved_feasible": 39,
+   "unresolved_infeasible": 3,
+   "charged": 574,
+   "certified_parameters": 46
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8003,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 419,
+   "certified_parameters": 45,
+   "assignments": 788,
+   "witnesses": 225,
+   "unresolved_feasible": 30,
+   "unresolved_infeasible": 2,
+   "partial": 21
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8004,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 458,
+   "certified_parameters": 45,
+   "assignments": 805,
+   "witnesses": 216,
+   "unresolved_feasible": 24,
+   "unresolved_infeasible": 1,
+   "partial": 18
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8005,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "certified_parameters": 45,
+   "assignments": 770,
+   "witnesses": 233,
+   "unresolved_feasible": 19,
+   "unresolved_infeasible": 3,
+   "charged": 470,
+   "partial": 19
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8006,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 571,
+   "certified_parameters": 42,
+   "assignments": 872,
+   "witnesses": 231,
+   "unresolved_feasible": 38,
+   "unresolved_infeasible": 2,
+   "partial": 24
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 8,
+   "seed": 8007,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 652,
+   "certified_parameters": 43,
+   "assignments": 858,
+   "witnesses": 236,
+   "unresolved_feasible": 28,
+   "unresolved_infeasible": 0,
+   "partial": 19
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10000,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "partial": 40,
+   "assignments": 3675,
+   "witnesses": 284,
+   "unresolved_feasible": 70,
+   "unresolved_infeasible": 2,
+   "charged": 2962,
+   "certified_parameters": 31
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10001,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 1983,
+   "assignments": 2934,
+   "witnesses": 280,
+   "unresolved_feasible": 62,
+   "unresolved_infeasible": 3,
+   "certified_parameters": 38,
+   "partial": 32
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10002,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 2778,
+   "partial": 44,
+   "assignments": 3292,
+   "witnesses": 263,
+   "unresolved_feasible": 96,
+   "unresolved_infeasible": 0,
+   "certified_parameters": 22
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10003,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 2532,
+   "partial": 48,
+   "certified_parameters": 32,
+   "assignments": 3211,
+   "witnesses": 273,
+   "unresolved_feasible": 82,
+   "unresolved_infeasible": 2
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10004,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 3164,
+   "partial": 36,
+   "assignments": 4105,
+   "witnesses": 272,
+   "unresolved_feasible": 73,
+   "unresolved_infeasible": 1,
+   "certified_parameters": 32
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10005,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 2381,
+   "partial": 41,
+   "assignments": 2706,
+   "witnesses": 266,
+   "unresolved_feasible": 77,
+   "unresolved_infeasible": 1,
+   "certified_parameters": 30
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10006,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 2605,
+   "partial": 41,
+   "assignments": 3025,
+   "witnesses": 270,
+   "unresolved_feasible": 67,
+   "unresolved_infeasible": 1,
+   "certified_parameters": 29
+  }
+ },
+ {
+  "spec": {
+   "kind": "random",
+   "n": 10,
+   "seed": 10007,
+   "count": 90
+  },
+  "stats": {
+   "graphs": 90,
+   "charged": 1990,
+   "partial": 42,
+   "assignments": 2782,
+   "witnesses": 266,
+   "unresolved_feasible": 71,
+   "unresolved_infeasible": 3,
+   "certified_parameters": 38
+  }
+ },
+ {
+  "spec": {
+   "kind": "petals",
+   "d": 3
+  },
+  "stats": {
+   "graphs": 5,
+   "witnesses": 81
+  }
+ },
+ {
+  "spec": {
+   "kind": "petals",
+   "d": 4
+  },
+  "stats": {
+   "graphs": 5,
+   "witnesses": 81
+  }
+ },
+ {
+  "spec": {
+   "kind": "petals",
+   "d": 5
+  },
+  "stats": {
+   "graphs": 5,
+   "witnesses": 81
+  }
+ }
+]

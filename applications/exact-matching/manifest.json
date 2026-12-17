@@ -1,0 +1,413 @@
+{
+  "items": [
+    {
+      "kind": "all",
+      "n": 1,
+      "index": 0,
+      "parts": 1
+    },
+    {
+      "kind": "all",
+      "n": 2,
+      "index": 0,
+      "parts": 1
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 0,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 1,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 2,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 3,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 4,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 5,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 6,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 7,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 8,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 9,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 10,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 11,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 12,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 13,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 14,
+      "parts": 16
+    },
+    {
+      "kind": "all",
+      "n": 3,
+      "index": 15,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 0,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 1,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 2,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 3,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 4,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 5,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 6,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 7,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 8,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 9,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 10,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 11,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 12,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 13,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 14,
+      "parts": 16
+    },
+    {
+      "kind": "partial",
+      "n": 4,
+      "index": 15,
+      "parts": 16
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 0,
+      "parts": 8
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 1,
+      "parts": 8
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 2,
+      "parts": 8
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 3,
+      "parts": 8
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 4,
+      "parts": 8
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 5,
+      "parts": 8
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 6,
+      "parts": 8
+    },
+    {
+      "kind": "complete",
+      "n": 5,
+      "index": 7,
+      "parts": 8
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "count": 400,
+      "seed": 6000
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "count": 400,
+      "seed": 6001
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "count": 400,
+      "seed": 6002
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "count": 400,
+      "seed": 6003
+    },
+    {
+      "kind": "random",
+      "n": 7,
+      "count": 400,
+      "seed": 7000
+    },
+    {
+      "kind": "random",
+      "n": 7,
+      "count": 400,
+      "seed": 7001
+    },
+    {
+      "kind": "random",
+      "n": 7,
+      "count": 400,
+      "seed": 7002
+    },
+    {
+      "kind": "random",
+      "n": 7,
+      "count": 400,
+      "seed": 7003
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "count": 400,
+      "seed": 8000
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "count": 400,
+      "seed": 8001
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "count": 400,
+      "seed": 8002
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "count": 400,
+      "seed": 8003
+    },
+    {
+      "kind": "random",
+      "n": 9,
+      "count": 400,
+      "seed": 9000
+    },
+    {
+      "kind": "random",
+      "n": 9,
+      "count": 400,
+      "seed": 9001
+    },
+    {
+      "kind": "random",
+      "n": 9,
+      "count": 400,
+      "seed": 9002
+    },
+    {
+      "kind": "random",
+      "n": 9,
+      "count": 400,
+      "seed": 9003
+    },
+    {
+      "kind": "ring",
+      "k": 3,
+      "q": 2
+    },
+    {
+      "kind": "ring",
+      "k": 3,
+      "q": 3
+    },
+    {
+      "kind": "ring",
+      "k": 3,
+      "q": 4
+    },
+    {
+      "kind": "ring",
+      "k": 3,
+      "q": 5
+    },
+    {
+      "kind": "ring",
+      "k": 5,
+      "q": 2
+    },
+    {
+      "kind": "ring",
+      "k": 5,
+      "q": 3
+    },
+    {
+      "kind": "ring",
+      "k": 5,
+      "q": 4
+    },
+    {
+      "kind": "ring",
+      "k": 5,
+      "q": 5
+    },
+    {
+      "kind": "ring",
+      "k": 7,
+      "q": 2
+    },
+    {
+      "kind": "ring",
+      "k": 7,
+      "q": 3
+    },
+    {
+      "kind": "ring",
+      "k": 7,
+      "q": 4
+    },
+    {
+      "kind": "ring",
+      "k": 7,
+      "q": 5
+    }
+  ],
+  "workers": 4
+}

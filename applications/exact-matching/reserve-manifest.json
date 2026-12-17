@@ -1,0 +1,193 @@
+{
+  "workers": 4,
+  "items": [
+    {
+      "kind": "exhaustive",
+      "i": 0
+    },
+    {
+      "kind": "exhaustive",
+      "i": 1
+    },
+    {
+      "kind": "exhaustive",
+      "i": 2
+    },
+    {
+      "kind": "exhaustive",
+      "i": 3
+    },
+    {
+      "kind": "exhaustive",
+      "i": 4
+    },
+    {
+      "kind": "exhaustive",
+      "i": 5
+    },
+    {
+      "kind": "exhaustive",
+      "i": 6
+    },
+    {
+      "kind": "exhaustive",
+      "i": 7
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6000,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6001,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6002,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6003,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6004,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6005,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6006,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 6,
+      "seed": 6007,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8000,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8001,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8002,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8003,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8004,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8005,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8006,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 8,
+      "seed": 8007,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10000,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10001,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10002,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10003,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10004,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10005,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10006,
+      "count": 90
+    },
+    {
+      "kind": "random",
+      "n": 10,
+      "seed": 10007,
+      "count": 90
+    },
+    {
+      "kind": "petals",
+      "d": 3
+    },
+    {
+      "kind": "petals",
+      "d": 4
+    },
+    {
+      "kind": "petals",
+      "d": 5
+    }
+  ]
+}
