@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "context_setting_reported": "fork_turns=none",
+  "instances": 90,
+  "dispatch_rounds": 3,
+  "batch_size": 3,
+  "retries_reported": 0,
+  "visible_non_reasoning_item_types": [
+    "agentMessage"
+  ],
+  "order_reported": [
+    "e01=C5 e02=C6 e03=C5 e04=C6 e05=C6 e06=C5 e07=D5 e08=D6 e09=D5 e10=D5 e11=D6 e12=D6 e13=E6 e14=E5 e15=E6 e16=E5 e17=E6 e18=E5 e19=A5 e20=A5 e21=A6 e22=A6 e23=A6 e24=A5 e25=B5 e26=B6 e27=B5 e28=B5 e29=B6 e30=B6",
+    "e31=A5 e32=A6 e33=A5 e34=A6 e35=A6 e36=A5 e37=C6 e38=C5 e39=C6 e40=C6 e41=C5 e42=C5 e43=D6 e44=D5 e45=D6 e46=D6 e47=D5 e48=D5 e49=B5 e50=B6 e51=B6 e52=B6 e53=B5 e54=B5 e55=E5 e56=E6 e57=E6 e58=E6 e59=E5 e60=E5",
+    "e61=D6 e62=D6 e63=D6 e64=D5 e65=D5 e66=D5 e67=A5 e68=A5 e69=A6 e70=A5 e71=A6 e72=A6 e73=C6 e74=C5 e75=C6 e76=C5 e77=C5 e78=C6 e79=E5 e80=E6 e81=E5 e82=E6 e83=E6 e84=E5 e85=B6 e86=B6 e87=B5 e88=B5 e89=B5 e90=B6"
+  ],
+  "prompt_scope": "schedule hashes reconstruct the planned inputs; no provider-side request attestation or token metering"
+}

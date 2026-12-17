@@ -1,5 +1,15 @@
 # Autonomous Research Discovery
 
+## 同样的两次调用，策略混用有优势吗？
+
+[等预算三组对照](equal-budget/README.md) · [逐轮原文](equal-budget/pairs.md) · [两次判分](equal-budget/judgments.md) · [三个仓库的分工与勘误](PROJECTS.md)
+
+四个数学案例各三轮，纯 R5、纯 R6、混合策略分别命中 **8/12、9/12、9/12**。按独立上下文复评，三组均为 10/12。没有复现稳定的混合优势。另列的 Strict Δ 案例全部 18 份回答命中。前后推理档位不同，分开统计。
+
+[迁移到 Exact Matching](applications/exact-matching/README.md) · [候选归约](applications/exact-matching/reserve.md) · [固定边反例](applications/exact-matching/pinning.md) · [程序与 Lean 的核验范围](applications/exact-matching/verification.md)
+
+## 历史实验
+
 **四个新案例** · [跨领域盲测与敏感性分析](generalization/README.md) 中，前三题完整命中 R5 为 7/12，R6 为 8/12。首选命中分别为 6/12 和 3/12。没有达到预设的跨案例一致改善标准。运行 `python3 -B generalization/check.py` 复核。
 
 **Strict Δ 复测** · [逆向归约 R6 与同期 R5](reverse/README.md) 在六轮中分别有 4 次和 0 次提出完整目标，尚未达到预设稳定门槛。用 `python3 -B compare_reverse.py` 复算。

@@ -1,5 +1,5 @@
 """Offline analysis of two-agent portfolios. No model calls."""
-import csv, hashlib, itertools, statistics, sys
+import csv, hashlib, itertools, json, statistics, sys
 from collections import defaultdict
 from pathlib import Path
 from build import base, read_plan, make_prompt
@@ -11,6 +11,8 @@ def digest(data):
 
 def read_answers():
     rows=read_plan()
+    audit=json.loads((base/'audit.json').read_text())
+    assert ' '.join(audit['order_reported']).split()==[r['id']+'='+r['case']+r['arm'] for r in rows]
     files={p.stem for p in (base/'raw').glob('*.md')}
     assert files=={r['id'] for r in rows}
     sums = (base/'raw/SHA256SUMS').read_text().splitlines()
