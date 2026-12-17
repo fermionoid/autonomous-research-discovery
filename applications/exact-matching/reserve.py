@@ -188,6 +188,8 @@ def solve(n,edges,d,minimum=None,maximum=None,depth=2):
     """
     if type(n)!=int or n<0 or (depth is not None and (type(depth)!=int or depth<0)):
         raise ValueError('invalid n or depth')
+    if type(d)!=int or not 1<=d<=max(1,n//2):
+        raise ValueError('modulus outside supported range')
     edges=tidy(edges)
     if any(not (0<=i<j<n and c in (0,1)) or
            not all(type(v) is int for v in (i,j,c)) for i,j,c in edges):
@@ -208,6 +210,10 @@ def solve(n,edges,d,minimum=None,maximum=None,depth=2):
         return {lo:a},set(),{'width':0}
     p=[(g,f) for g,f in flips(a,b) if g]
     assert min(g for g,_ in p)>0
+    initial=extend(a,a,p)
+    if len(initial)==hi-lo+1:
+        return initial,set(),dict(width=hi-lo,initial_interval=True,
+                                  search_from_min=0,search_from_max=0)
     core,R,K,active=locate(n,edges,a,p,d)
     f=sum(g==d for g,_ in p)
     others=[g for g,_ in p if g!=d]
