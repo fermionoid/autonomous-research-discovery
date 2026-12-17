@@ -27,3 +27,9 @@ Conversely suppose both intervals contain at least m integers and the clipped bo
 Run `python3 -B visibility.py`. For 0 ≤ U,V ≤ 10, 1 ≤ α < β ≤ 8 coprime with β ≠ 2α, this compares the predicted equivalence classes to the explicit sets of scalar values in both directions. The gadget enumeration independently sums their coordinate choices. It checks 2,926 hexagons, 58,520 labelled spectra, and 20,316 descriptions redundant within their fixed rectangle and weights. These counts are arithmetic checks, not independent graph instances or a test of polynomial solvability.
 
 For a small example take a = 1, b = 3, m = 4. Replacing one {0,1,4} gadget among four by {0,4} removes (4,0) without removing scalar weight 4. The scalar membership query for 4 now has to use (1,1) instead. Querying on restricted graphs or obtaining a particular witness can carry more information than the original scalar set.
+
+### Formal arithmetic statement
+
+[Visibility.lean](Visibility.lean) proves the entire equivalence for two given filled integer hexagons with the same rectangle. It assumes positive normalized coefficients and a Bézout identity, derives the primitive fiber step, and proves the forward and reverse implications. The necessity proof checks the first extra diagonal directly. If it can move down to the other band at all, that band already has at least m diagonals. The proof does not formalize the graph-to-hexagon theorem, graph gadget realization, or a general Exact Matching algorithm.
+
+Run `lean -j1 -DwarningAsError=true Visibility.lean` with Lean 4.37.0. The reported dependencies of `Visibility.criterion` were propext, Classical.choice and Quot.sound.
