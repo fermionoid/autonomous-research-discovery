@@ -5,8 +5,8 @@
 | 仓库 | 当前可用的内容 | 优先复核事项 |
 |---|---|---|
 | [Deterministic Exact Matching · 公开](https://github.com/fermionoid/deterministic-exact-matching/tree/437bec55d3589f12e4ea5d81da67498deda4eb65) | 原始问题、26 条核查任务、固定群求解器、结构引理、极值与反例 | 原问题要求红边数恰为 k。先用单个模见证做整数修正，明确何时返回 unknown。|
-| [Strict Δ · 私有](https://github.com/fermionoid/strict-delta-modular-ip/tree/c14a46281e73ab0b9b817b1362a4d53a90bbf1ab) | 固定 Δ 下严格模整数可行性与见证构造的候选稿 | 先核对删点定理、三端口拼接和恢复，再判断复杂度。没有覆盖一般线性优化。|
-| [Autonomous Research Discovery · 私有](README.md) | 选题策略、盲测、[可执行迁移实验](applications/exact-matching/README.md) | 区分命中已知问题、提出可验证的新命题、证明命题三种成果。|
+| [Strict Δ · 公开](https://github.com/fermionoid/strict-delta-modular-ip/tree/c14a46281e73ab0b9b817b1362a4d53a90bbf1ab) | 固定 Δ 下严格模整数可行性与见证构造的候选稿 | 先核对删点定理、三端口拼接和恢复，再判断复杂度。没有覆盖一般线性优化。|
+| [Autonomous Research Discovery · 公开](README.md) | 选题策略、盲测、[可执行迁移实验](applications/exact-matching/README.md) | 区分命中已知问题、提出可验证的新命题、证明命题三种成果。|
 
 ## 两次迁移做了什么
 
@@ -16,4 +16,4 @@
 
 ## Strict Δ 版本勘误
 
-初始私仓导入的 Git tree 与公开版子目录一致。公开稿及私仓 [§6](https://github.com/fermionoid/strict-delta-modular-ip/blob/c14a46281e73ab0b9b817b1362a4d53a90bbf1ab/tu-feasibility.md#L237-L243) 写出 t = 0，a = b = 1，u = s = 0。此时 a + 2b + s = 3。模 5 取到 4 的唯一见证是 **(a,b,t,u,s) = (0,2,0,0,0)**。t 为 1 时至多为 3，t 为 2 时为 1。这个例子已在[小测试](applications/exact-matching/test_transfer.py)中列为回归检查。这里只记录错误与改法，没有同步修改两个源仓库。示例更正对主证明的可靠性不作担保。
+初始导入的 Git tree 与公开版子目录一致。公开稿及独立仓库初版 [§6](https://github.com/fermionoid/strict-delta-modular-ip/blob/c14a46281e73ab0b9b817b1362a4d53a90bbf1ab/tu-feasibility.md#L237-L243) 写出 t = 0，a = b = 1，u = s = 0。此时 a + 2b + s = 3。模 5 取到 4 的唯一见证是 **(a,b,t,u,s) = (0,2,0,0,0)**。t 为 1 时至多为 3，t 为 2 时为 1。这个例子已在[小测试](applications/exact-matching/test_transfer.py)中列为回归检查。独立仓库的 README 已标注勘误，初版正文和 PDF 保留原样。示例更正对主证明的可靠性不作担保。

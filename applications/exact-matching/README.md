@@ -4,7 +4,7 @@
 
 ## English
 
-This private application tests whether a modular matching witness can be corrected to the desired **integer** number of red edges. The general problem remains open in this work. No external review or priority claim is implied.
+This research application tests whether a modular matching witness can be corrected to the desired **integer** number of red edges. The general problem remains open in this work. No external review or priority claim is implied.
 
 - **Start with [the reserve argument](reserve.md).** Compute two extrema and keep their disjoint alternating cycles. Use one modular witness to correct the residue. In an explicit parameter regime, unaffected cycles fill the remaining distance except near the endpoints. [adaptive.py](adaptive.py) implements this reduction. A separate [block test](reserve.py) can certify sufficient conditions without a group oracle.
 - **See [a limitation of pins](pinning.md).** On a family of simple bipartite graphs a unique residue minimum may require arbitrarily many pins to become an ordinary minimum. Even extrema under smaller coprime red-count moduli miss necessary edges under an explicit budget.
@@ -39,4 +39,4 @@ answer = bridge.solve(instance, depth=1, fallback=decision.solve)
 
 另一个结果是[固定边策略的反例](pinning.md)。即使目标是某个模数下唯一的最低成本匹配，也可能需要固定随规模增长的边数才能让它成为普通最低成本匹配。它说明一种证明路线有局限，没有推翻一般算法的可能性。
 
-[验证记录](verification.md) 区分穷举、抽样、局部 Lean 核验和未验证的全局步骤。默认程序保留 unknown，不把找不到见证当成无解。公开仓库未改动。
+[验证记录](verification.md) 区分穷举、抽样、局部 Lean 核验和未验证的全局步骤。默认程序保留 unknown，不把找不到见证当成无解。上游 Exact Matching 仓库未改动。
