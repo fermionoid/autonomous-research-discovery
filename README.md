@@ -1,6 +1,8 @@
 # Autonomous Research Discovery
 
-**最新复测** · [逆向归约 R6 与同期 R5](reverse/README.md) 在六轮中分别有 4 次和 0 次提出完整目标，尚未达到预设稳定门槛。用 `python3 -B compare_reverse.py` 复算。
+**四个新案例** · [跨领域盲测与敏感性分析](generalization/README.md) 中，前三题完整命中 R5 为 7/12，R6 为 8/12。首选命中分别为 6/12 和 3/12。没有达到预设的跨案例一致改善标准。运行 `python3 -B generalization/check.py` 复核。
+
+**Strict Δ 复测** · [逆向归约 R6 与同期 R5](reverse/README.md) 在六轮中分别有 4 次和 0 次提出完整目标，尚未达到预设稳定门槛。用 `python3 -B compare_reverse.py` 复算。
 
 ## 首次复测 · R1 与 R5
 
